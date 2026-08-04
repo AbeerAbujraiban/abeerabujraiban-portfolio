@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Base ──────────────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-50;
+    @apply transition-colors duration-300;
+    font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    @apply bg-violet-500/20 text-violet-900 dark:text-violet-100;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-violet-600 ring-offset-2 ring-offset-zinc-50 dark:ring-violet-400 dark:ring-offset-zinc-950 rounded-sm;
+  }
+
+  ::-webkit-scrollbar       { width: 5px; }
+  ::-webkit-scrollbar-track { @apply bg-transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-zinc-300 dark:bg-zinc-700 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-zinc-400 dark:bg-zinc-600; }
+}
+
+/* ─── Utilities ─────────────────────────────────────────────────────────────── */
+@layer utilities {
+  /* ── Gradient text — violet (main page) */
+  .gradient-text {
+    @apply bg-gradient-to-r from-violet-600 via-purple-500 to-indigo-600;
+    @apply dark:from-violet-400 dark:via-fuchsia-400 dark:to-indigo-400;
+    @apply bg-clip-text text-transparent;
+  }
+
+  /* ── Gradient text — rose (design page) */
+  .gradient-text-rose {
+    @apply bg-gradient-to-r from-rose-400 via-pink-400 to-orange-400;
+    @apply bg-clip-text text-transparent;
+  }
+
+  /* ── Dot grids */
+  .dot-grid {
+    background-image: radial-gradient(circle, rgb(161 161 170 / 0.4) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .dark .dot-grid {
+    background-image: radial-gradient(circle, rgb(63 63 70 / 0.5) 1px, transparent 1px);
+  }
+  .dot-grid-dark {
+    background-image: radial-gradient(circle, rgb(55 55 65 / 0.7) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* ── Section labels */
+  .section-label {
+    @apply inline-flex items-center gap-2.5 text-[11px] font-bold tracking-[0.2em] uppercase text-violet-600 dark:text-violet-400;
+  }
+  .section-label::before {
+    content: "";
+    @apply block w-6 h-px bg-violet-600 dark:bg-violet-400;
+  }
+  .section-label-rose {
+    @apply inline-flex items-center gap-2.5 text-[11px] font-bold tracking-[0.2em] uppercase text-rose-400;
+  }
+  .section-label-rose::before {
+    content: "";
+    @apply block w-6 h-px bg-rose-400;
+  }
+
+  /* ── Cards */
+  .card {
+    @apply rounded-2xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900;
+    @apply transition-all duration-300;
+  }
+  .card-hover {
+    @apply hover:border-violet-300 dark:hover:border-violet-700;
+    @apply hover:shadow-[0_8px_40px_-8px_rgb(124_58_237_/_0.15)];
+    @apply dark:hover:shadow-[0_8px_40px_-8px_rgb(167_139_250_/_0.12)];
+    @apply hover:-translate-y-1;
+  }
+  .card-accent-border {
+    @apply border-l-2 border-l-violet-600/30 dark:border-l-violet-400/30;
+  }
+
+  /* ── Masonry */
+  .masonry {
+    columns: 1;
+    column-gap: 1rem;
+  }
+  @media (min-width: 640px)  { .masonry { columns: 2; } }
+  @media (min-width: 1024px) { .masonry { columns: 3; } }
+  .masonry-item {
+    break-inside: avoid;
+    margin-bottom: 1rem;
+  }
+
+  /* ── Shimmer animation for gradient text */
+  .gradient-text-animated {
+    background-size: 200% auto;
+    animation: shimmer 5s linear infinite;
+  }
+  @keyframes shimmer {
+    0%   { background-position: 0% center; }
+    100% { background-position: -200% center; }
+  }
+
+  /* ── Glow pulse for CTA buttons */
+  .glow-ring {
+    position: relative;
+  }
+  .glow-ring::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 9999px;
+    background: inherit;
+    opacity: 0;
+    filter: blur(12px);
+    transition: opacity 300ms ease;
+    z-index: -1;
+  }
+  .glow-ring:hover::after {
+    opacity: 0.45;
+  }
+
+  /* ── Hide scrollbar (keep functionality) */
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* ── Noise overlay for hero sections */
+  .noise-overlay {
+    position: relative;
+  }
+  .noise-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.025;
+    pointer-events: none;
+    z-index: 1;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 128px 128px;
+  }
+}
+
+/* ─── Gallery blob drift animations ─────────────────────────────────────────── */
+@keyframes gallery-drift-a {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  33%  { transform: translate(14px, -20px) scale(1.06); }
+  66%  { transform: translate(-8px, 12px) scale(0.97); }
+}
+@keyframes gallery-drift-b {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  33%  { transform: translate(-16px, 18px) scale(0.95); }
+  66%  { transform: translate(10px, -14px) scale(1.05); }
+}
+@keyframes gallery-drift-c {
+  0%, 100% { transform: translate(0px, 0px); }
+  50%  { transform: translate(8px, 22px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-blob { animation: none !important; }
+}
+
+
+/* ─── Reduced motion ────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

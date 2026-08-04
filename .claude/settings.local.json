@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\VICTUS\\\\abeer-portfolio\\\\public\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object FullName | Select-Object -First 40)",
+      "Bash(npm run *)",
+      "Read(//tmp/**)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(pkill -f \"next dev\")"
+    ]
+  }
+}
