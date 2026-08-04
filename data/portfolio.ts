@@ -10,7 +10,7 @@ export const personalInfo = {
   phone: "962791884679",
   phoneDisplay: "+962 7 9188 4679",
   whatsapp: "https://wa.me/962791884679",
-  linkedin: "https://www.linkedin.com/in/abeer-a-9785442b1",
+  linkedin: "https://www.linkedin.com/in/abeer-abujraiban",
   github: "https://github.com/Abeerfozan",
   cvUrl: "/Abeer_Abujraiban_CV.pdf",
   status: "Open to internships & training",
