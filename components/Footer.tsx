@@ -19,7 +19,7 @@ export default function Footer() {
           </span>
         </div>
         <p className="text-xs text-zinc-400 dark:text-zinc-600">
-          © {new Date().getFullYear()} · Built with Next.js & Tailwind CSS
+          © {new Date().getFullYear()} · © 2026 Abeer Abujraiban. All rights reserved.
         </p>
       </div>
     </footer>
