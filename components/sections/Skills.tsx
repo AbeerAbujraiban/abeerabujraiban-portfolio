@@ -41,6 +41,13 @@ const categories = [
     labelClass: "text-fuchsia-700 dark:text-fuchsia-400",
     pillClass: "bg-fuchsia-100 dark:bg-fuchsia-900/40 text-fuchsia-800 dark:text-fuchsia-300 border border-fuchsia-200 dark:border-fuchsia-800/60 hover:bg-fuchsia-200 dark:hover:bg-fuchsia-800/50",
   },
+  {
+    title: "Software Testing & QA",
+    items: skills.qa,
+    wrapClass: "border-teal-200/80 dark:border-teal-900/40 bg-gradient-to-br from-teal-50 to-white dark:from-teal-950/20 dark:to-zinc-900",
+    labelClass: "text-teal-700 dark:text-teal-400",
+    pillClass: "bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-800/60 hover:bg-teal-200 dark:hover:bg-teal-800/50",
+  },
 ];
 
 export default function Skills() {
@@ -62,9 +69,9 @@ export default function Skills() {
           </h2>
         </AnimatedSection>
 
-        <StaggerList className="grid sm:grid-cols-2 lg:grid-cols-6 gap-5" stagger={0.1}>
-          {categories.map(({ title, items, wrapClass, labelClass, pillClass }, index) => (
-            <StaggerItem key={title} className={index < 3 ? "lg:col-span-2" : "lg:col-span-3"}>
+        <StaggerList className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" stagger={0.1}>
+          {categories.map(({ title, items, wrapClass, labelClass, pillClass }) => (
+            <StaggerItem key={title}>
               <motion.div
                 whileHover={{ y: -5, scale: 1.015 }}
                 transition={{ type: "spring", stiffness: 320, damping: 26 }}

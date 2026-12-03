@@ -30,9 +30,10 @@ export const about = {
 export const skills = {
   languages: ["C++", "C#", "Java", "JavaScript", "Dart"],
   web: ["HTML", "CSS", "Node.js"],
-  frameworks: ["React Native", "Flutter"],
+  frameworks: ["React", "React Native", "Flutter"],
   design: ["Figma", "Adobe XD", "Adobe Photoshop", "Adobe Illustrator", "Procreate", "Canva"],
   concepts: ["OOP", "Software Design Patterns", "Responsive Web Design", "UI/UX Design"],
+  qa: ["Manual Testing", "Test Case Design", "Bug Reporting"],
 };
 
 // Projects
