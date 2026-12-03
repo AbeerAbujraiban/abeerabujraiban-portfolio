@@ -44,9 +44,9 @@ const categories = [
   {
     title: "Software Testing & QA",
     items: skills.qa,
-    wrapClass: "border-teal-200/80 dark:border-teal-900/40 bg-gradient-to-br from-teal-50 to-white dark:from-teal-950/20 dark:to-zinc-900",
-    labelClass: "text-teal-700 dark:text-teal-400",
-    pillClass: "bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-800/60 hover:bg-teal-200 dark:hover:bg-teal-800/50",
+    wrapClass: "border-sky-200/80 dark:border-sky-900/40 bg-gradient-to-br from-sky-50 to-white dark:from-sky-950/20 dark:to-zinc-900",
+    labelClass: "text-sky-700 dark:text-sky-400",
+    pillClass: "bg-sky-100 dark:bg-sky-900/40 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800/60 hover:bg-sky-200 dark:hover:bg-sky-800/50",
   },
 ];
 
