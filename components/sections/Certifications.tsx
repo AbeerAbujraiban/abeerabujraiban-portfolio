@@ -7,7 +7,7 @@ import { certifications } from "@/data/portfolio";
 import AnimatedSection from "@/components/ui/AnimatedSection";
 import Lightbox from "@/components/ui/Lightbox";
 
-const coursesIds = ["ccna", "cybersecurity", "asp-net"];
+const coursesIds = ["ccna", "cybersecurity", "intro-cybersecurity", "intro-modern-ai", "digital-awareness", "resume-with-ai"];
 
 const certGroups = [
   {
@@ -20,9 +20,8 @@ const certGroups = [
 ];
 
 const coursesCerts = certifications.filter((c) => coursesIds.includes(c.id));
-const certImages = coursesCerts.map((c) => ({ src: c.image, alt: c.name }));
-
-export default function Certifications() {
+export default function Certifications({ availableImages }: { availableImages: string[] }) {
+  const certImages = coursesCerts.filter((c) => availableImages.includes(c.image)).map((c) => ({ src: c.image, alt: c.name }));
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   return (
@@ -38,7 +37,7 @@ export default function Certifications() {
             <span className="italic gradient-text">Credentials.</span>
           </h2>
           <p className="text-zinc-500 dark:text-zinc-400 mb-16 text-sm">
-            Click any card to view the certificate.
+            Click any card to view or verify the certificate.
           </p>
         </AnimatedSection>
 
@@ -47,7 +46,7 @@ export default function Certifications() {
             const GroupIcon = group.icon;
             const groupItems = group.ids.map((id) => {
               const cert = certifications.find((c) => c.id === id)!;
-              const flatIndex = coursesCerts.findIndex((c) => c.id === id);
+              const flatIndex = certImages.findIndex((c) => c.src === cert.image);
               return { ...cert, flatIndex };
             });
 
@@ -67,11 +66,15 @@ export default function Certifications() {
                   {groupItems.map((cert, i) => (
                     <AnimatedSection key={cert.id} delay={i * 0.07}>
                       <motion.button
-                        onClick={() => setLightboxIndex(cert.flatIndex)}
+                        onClick={() => {
+                          if (cert.flatIndex >= 0) setLightboxIndex(cert.flatIndex);
+                          else if (cert.verificationUrl) window.open(cert.verificationUrl, "_blank", "noopener,noreferrer");
+                        }}
+                        disabled={cert.flatIndex < 0 && !cert.verificationUrl}
                         whileHover={{ y: -4 }}
                         transition={{ duration: 0.2 }}
                         className="card card-hover w-full text-left p-5 group focus-visible:ring-2 focus-visible:ring-violet-600 rounded-2xl"
-                        aria-label={`View ${cert.name} certificate`}
+                        aria-label={`${cert.flatIndex >= 0 ? "View" : "Verify"} ${cert.name} certificate`}
                       >
                         <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${group.iconBg} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                           <Award size={18} className={group.color} aria-hidden="true" />
@@ -88,7 +91,7 @@ export default function Certifications() {
                           {cert.description}
                         </p>
                         <span className="mt-3 inline-flex text-[11px] font-semibold tracking-wide text-violet-500 dark:text-violet-400 group-hover:text-violet-700 dark:group-hover:text-violet-300 transition-colors">
-                          View Certificate →
+                          {cert.flatIndex >= 0 ? "View Certificate →" : cert.verificationUrl ? "Verify Certificate ↗" : "Certificate unavailable"}
                         </span>
                       </motion.button>
                     </AnimatedSection>

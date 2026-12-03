@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import { certifications } from "@/data/portfolio";
 import Navbar from "@/components/Navbar";
 import LenisProvider from "@/components/LenisProvider";
 import BackToTop from "@/components/BackToTop";
@@ -13,6 +16,9 @@ import Contact from "@/components/sections/Contact";
 import Footer from "@/components/Footer";
 
 export default function Home() {
+  const availableCertificateImages = certifications
+    .filter((cert) => existsSync(join(process.cwd(), "public", cert.image.replace(/^\//, ""))))
+    .map((cert) => cert.image);
   return (
     <LenisProvider>
       <Navbar />
@@ -22,8 +28,8 @@ export default function Home() {
         <Projects />
         <CaseStudies />
         <Skills />
+        <Certifications availableImages={availableCertificateImages} />
         <Experience />
-        <Certifications />
         <DesignWorld />
         <Contact />
       </main>

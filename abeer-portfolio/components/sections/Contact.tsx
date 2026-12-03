@@ -25,9 +25,8 @@ export default function Contact() {
               <span className="italic gradient-text">together.</span>
             </h2>
             <p className="text-base sm:text-lg text-zinc-500 dark:text-zinc-400 mb-10 leading-[1.8] max-w-lg">
-              I&apos;m actively looking for a software engineering training or
-              internship. Whether you have a role, a project, or just want to say
-              hi — my inbox is always open.
+              Whether you have a software engineering opportunity, a project,
+              or just want to say hi — my inbox is always open.
             </p>
           </AnimatedSection>
 

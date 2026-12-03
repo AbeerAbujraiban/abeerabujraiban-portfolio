@@ -7,28 +7,35 @@ import { skills } from "@/data/portfolio";
 
 const categories = [
   {
-    title: "Languages",
+    title: "Programming Languages",
     items: skills.languages,
     wrapClass: "border-violet-200/80 dark:border-violet-900/40 bg-gradient-to-br from-violet-50 to-white dark:from-violet-950/20 dark:to-zinc-900",
     labelClass: "text-violet-700 dark:text-violet-400",
     pillClass: "bg-violet-100 dark:bg-violet-900/40 text-violet-800 dark:text-violet-300 border border-violet-200 dark:border-violet-800/60 hover:bg-violet-200 dark:hover:bg-violet-800/50",
   },
   {
-    title: "Frameworks",
-    items: skills.frameworks,
+    title: "Web Technologies",
+    items: skills.web,
     wrapClass: "border-indigo-200/80 dark:border-indigo-900/40 bg-gradient-to-br from-indigo-50 to-white dark:from-indigo-950/20 dark:to-zinc-900",
     labelClass: "text-indigo-700 dark:text-indigo-400",
     pillClass: "bg-indigo-100 dark:bg-indigo-900/40 text-indigo-800 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800/60 hover:bg-indigo-200 dark:hover:bg-indigo-800/50",
   },
   {
-    title: "Design Tools",
+    title: "Frameworks & Libraries",
+    items: skills.frameworks,
+    wrapClass: "border-blue-200/80 dark:border-blue-900/40 bg-gradient-to-br from-blue-50 to-white dark:from-blue-950/20 dark:to-zinc-900",
+    labelClass: "text-blue-700 dark:text-blue-400",
+    pillClass: "bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 border border-blue-200 dark:border-blue-800/60 hover:bg-blue-200 dark:hover:bg-blue-800/50",
+  },
+  {
+    title: "UI/UX & Design Tools",
     items: skills.design,
     wrapClass: "border-purple-200/80 dark:border-purple-900/40 bg-gradient-to-br from-purple-50 to-white dark:from-purple-950/20 dark:to-zinc-900",
     labelClass: "text-purple-700 dark:text-purple-400",
     pillClass: "bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 border border-purple-200 dark:border-purple-800/60 hover:bg-purple-200 dark:hover:bg-purple-800/50",
   },
   {
-    title: "Concepts",
+    title: "Core Competencies",
     items: skills.concepts,
     wrapClass: "border-fuchsia-200/80 dark:border-fuchsia-900/40 bg-gradient-to-br from-fuchsia-50 to-white dark:from-fuchsia-950/20 dark:to-zinc-900",
     labelClass: "text-fuchsia-700 dark:text-fuchsia-400",
@@ -55,9 +62,9 @@ export default function Skills() {
           </h2>
         </AnimatedSection>
 
-        <StaggerList className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5" stagger={0.1}>
-          {categories.map(({ title, items, wrapClass, labelClass, pillClass }) => (
-            <StaggerItem key={title}>
+        <StaggerList className="grid sm:grid-cols-2 lg:grid-cols-6 gap-5" stagger={0.1}>
+          {categories.map(({ title, items, wrapClass, labelClass, pillClass }, index) => (
+            <StaggerItem key={title} className={index < 3 ? "lg:col-span-2" : "lg:col-span-3"}>
               <motion.div
                 whileHover={{ y: -5, scale: 1.015 }}
                 transition={{ type: "spring", stiffness: 320, damping: 26 }}

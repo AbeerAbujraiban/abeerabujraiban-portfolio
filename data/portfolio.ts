@@ -11,9 +11,8 @@ export const personalInfo = {
   phoneDisplay: "+962 7 9188 4679",
   whatsapp: "https://wa.me/962791884679",
   linkedin: "https://www.linkedin.com/in/abeer-abujraiban",
-  github: "https://github.com/Abeerfozan",
+  github: "https://github.com/AbeerAbujraiban",
   cvUrl: "/Abeer_Abujraiban_CV.pdf",
-  status: "Open to internships & training",
   university: "Jordan University of Science and Technology (JUST)",
   degree: "B.Sc. Software Engineering",
   graduationDate: "July 2026",
@@ -30,10 +29,11 @@ export const about = {
 
 // Skills
 export const skills = {
-  languages: ["C++", "C#", "Java", "JavaScript", "Dart", "HTML", "CSS"],
-  frameworks: ["React Native", "Node.js", "Flutter"],
-  design: ["Figma", "Photoshop", "Illustrator", "Canva"],
-  concepts: ["UI/UX Design", "Responsive Web", "OOP", "MVC", "Design Patterns"],
+  languages: ["C++", "C#", "Java", "JavaScript", "Dart"],
+  web: ["HTML", "CSS", "Node.js"],
+  frameworks: ["React Native", "Flutter"],
+  design: ["Figma", "Adobe XD", "Adobe Photoshop", "Adobe Illustrator", "Procreate", "Canva"],
+  concepts: ["OOP", "Software Design Patterns", "Responsive Web Design", "UI/UX Design"],
 };
 
 // Projects
@@ -59,9 +59,9 @@ export const projects = [
     description:
       "Bilingual (EN/AR, RTL) full-stack web app for university event browsing and real-time ticket/seat reservation with concurrency-safe booking and role-based access.",
     longDescription:
-      "A full-stack web application for university event management with bilingual support (EN/AR, RTL layout), concurrency-safe seat reservation, and role-based access for admins, organizers, and attendees. Built with MVC + Factory/Strategy/DAO patterns.",
+      "A full-stack web application for university event management with bilingual support (EN/AR, RTL layout), concurrency-safe seat reservation, and role-based access for admins, organizers, and attendees. Built with Factory Method, Strategy, and DAO design patterns.",
     tech: ["Java", "Servlets/JSP", "SQL Server", "Bootstrap 5", "Tomcat"],
-    patterns: ["MVC", "Factory", "Strategy", "DAO"],
+    patterns: ["Factory Method", "Strategy", "DAO"],
     team: "",
     images: [],
     image: "",
@@ -130,16 +130,41 @@ export const certifications = [
   {
     id: "cybersecurity",
     name: "Industrial Cybersecurity Essentials",
-    issuer: "",
+    issuer: "Cisco",
     description: "Foundations of industrial cybersecurity, threat landscapes, and defensive practices.",
     image: "/certificates/industrial-cybersecurity.webp",
   },
   {
-    id: "asp-net",
-    name: "ASP.NET MVC Core 7",
-    issuer: "",
-    description: "Certification in ASP.NET Core MVC 7 web development and design patterns.",
-    image: "/certificates/asp-net-mvc-core-7.webp",
+    id: "intro-cybersecurity",
+    name: "Introduction to Cybersecurity",
+    issuer: "Cisco Networking Academy",
+    description: "Completed September 23, 2026.",
+    image: "/certificates/intro-cybersecurity.webp",
+    verificationUrl: "https://www.netacad.com/recognitions/verify/6e7d0642-407a-40ac-8813-c64a8b3a51df",
+  },
+  {
+    id: "intro-modern-ai",
+    name: "Introduction to Modern AI",
+    issuer: "Cisco Networking Academy",
+    description: "Completed September 23, 2026.",
+    image: "/certificates/intro-modern-ai.webp",
+    verificationUrl: "https://www.netacad.com/recognitions/verify/9ca4b55d-517b-4d41-852e-75dd8b22229c",
+  },
+  {
+    id: "digital-awareness",
+    name: "Digital Awareness",
+    issuer: "Cisco Networking Academy",
+    description: "Completed September 25, 2026.",
+    image: "/certificates/digital-awareness.webp",
+    verificationUrl: "https://www.netacad.com/recognitions/verify/fe238568-e84c-4b16-a40f-5068f6a5d339",
+  },
+  {
+    id: "resume-with-ai",
+    name: "Build your Resume with AI",
+    issuer: "Cisco Networking Academy",
+    description: "Completed September 23, 2026.",
+    image: "/certificates/resume-with-ai.webp",
+    verificationUrl: "https://www.netacad.com/recognitions/verify/441598ff-0087-4d3b-b15a-c3495dcdf020",
   },
   {
     id: "ghirass",
@@ -183,7 +208,7 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
-  { label: "Experience", href: "#experience" },
   { label: "Certificates", href: "#certifications" },
+  { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];

@@ -91,14 +91,6 @@ export default function Hero() {
 
       <div className="relative z-10 max-w-4xl w-full mx-auto text-center" style={{ perspective: "800px" }}>
 
-        {/* Status badge */}
-        <FadeUp delay={0}>
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 mb-10 rounded-full text-xs font-semibold tracking-wide border border-violet-200 dark:border-violet-800/60 bg-violet-50 dark:bg-violet-950/40 text-violet-700 dark:text-violet-300">
-            <span className="w-1.5 h-1.5 rounded-full bg-violet-500 animate-pulse" aria-hidden="true" />
-            {personalInfo.status}
-          </span>
-        </FadeUp>
-
         {/* Accessible heading — visually hidden, screen readers use this */}
         <h1 className="sr-only">{personalInfo.name}</h1>
 
