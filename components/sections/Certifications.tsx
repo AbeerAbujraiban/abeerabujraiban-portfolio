@@ -37,7 +37,7 @@ export default function Certifications({ availableImages }: { availableImages: s
             <span className="italic gradient-text">Credentials.</span>
           </h2>
           <p className="text-zinc-500 dark:text-zinc-400 mb-16 text-sm">
-            Click any card to view or verify the certificate.
+            Click any card to view the certificate.
           </p>
         </AnimatedSection>
 
@@ -66,15 +66,12 @@ export default function Certifications({ availableImages }: { availableImages: s
                   {groupItems.map((cert, i) => (
                     <AnimatedSection key={cert.id} delay={i * 0.07}>
                       <motion.button
-                        onClick={() => {
-                          if (cert.flatIndex >= 0) setLightboxIndex(cert.flatIndex);
-                          else if (cert.verificationUrl) window.open(cert.verificationUrl, "_blank", "noopener,noreferrer");
-                        }}
-                        disabled={cert.flatIndex < 0 && !cert.verificationUrl}
+                        onClick={() => setLightboxIndex(cert.flatIndex)}
+                        disabled={cert.flatIndex < 0}
                         whileHover={{ y: -4 }}
                         transition={{ duration: 0.2 }}
                         className="card card-hover w-full text-left p-5 group focus-visible:ring-2 focus-visible:ring-violet-600 rounded-2xl"
-                        aria-label={`${cert.flatIndex >= 0 ? "View" : "Verify"} ${cert.name} certificate`}
+                        aria-label={`View ${cert.name} certificate`}
                       >
                         <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${group.iconBg} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                           <Award size={18} className={group.color} aria-hidden="true" />
@@ -91,7 +88,7 @@ export default function Certifications({ availableImages }: { availableImages: s
                           {cert.description}
                         </p>
                         <span className="mt-3 inline-flex text-[11px] font-semibold tracking-wide text-violet-500 dark:text-violet-400 group-hover:text-violet-700 dark:group-hover:text-violet-300 transition-colors">
-                          {cert.flatIndex >= 0 ? "View Certificate →" : cert.verificationUrl ? "Verify Certificate ↗" : "Certificate unavailable"}
+                          {cert.flatIndex >= 0 ? "View Certificate →" : "Certificate unavailable"}
                         </span>
                       </motion.button>
                     </AnimatedSection>
