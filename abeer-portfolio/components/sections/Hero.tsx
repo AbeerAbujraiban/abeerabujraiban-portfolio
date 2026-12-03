@@ -71,22 +71,28 @@ function FadeUp({
 
 /* ── Component ────────────────────────────────────────────────────────── */
 export default function Hero() {
+  const reduced = useReducedMotion();
+
   return (
     <section
       aria-label="Introduction"
-      className="noise-overlay relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-4"
+      className="noise-overlay relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-4 bg-zinc-50 dark:bg-zinc-950"
     >
       {/* Dot grid */}
       <div className="absolute inset-0 dot-grid" aria-hidden="true" />
 
-      {/* Ambient orbs - static when reduced motion is preferred */}
-      <div
+      {/* Animated orbs - violet/indigo palette */}
+      <motion.div
         aria-hidden="true"
-        className="absolute -top-40 -left-52 w-[700px] h-[700px] rounded-full bg-violet-500/8 dark:bg-violet-500/7 blur-3xl pointer-events-none"
+        animate={reduced ? {} : { x: [0, 50, 0], y: [0, -30, 0] }}
+        transition={{ duration: 20, repeat: Infinity, ease: "easeInOut" }}
+        className="absolute -top-20 left-1/4 w-[700px] h-[700px] rounded-full bg-violet-500/10 blur-3xl pointer-events-none"
       />
-      <div
+      <motion.div
         aria-hidden="true"
-        className="absolute -bottom-40 -right-52 w-[600px] h-[600px] rounded-full bg-indigo-500/8 dark:bg-indigo-500/7 blur-3xl pointer-events-none"
+        animate={reduced ? {} : { x: [0, -40, 0], y: [0, 30, 0] }}
+        transition={{ duration: 24, repeat: Infinity, ease: "easeInOut" }}
+        className="absolute -bottom-20 right-1/4 w-[600px] h-[600px] rounded-full bg-indigo-500/8 blur-3xl pointer-events-none"
       />
 
       <div className="relative z-10 max-w-4xl w-full mx-auto text-center" style={{ perspective: "800px" }}>
