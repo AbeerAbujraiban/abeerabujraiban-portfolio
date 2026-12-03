@@ -61,7 +61,7 @@ export const designCategories: DesignCategory[] = [
       { src: "/designs/lwc-02.webp",    width: 1024, height: 1024, alt: "Social Media 5"  },
       { src: "/designs/lwc-03.webp",    width: 1024, height: 1024, alt: "Social Media 6"  },
       { src: "/designs/lwc-04.webp",    width: 1024, height: 1024, alt: "Social Media 7"  },
-      // Others — current contents (4)
+      // Others - current contents (4)
       { src: "/designs/others-01.webp", width: 819,  height: 1024, alt: "Social Media 8"  },
       { src: "/designs/others-02.webp", width: 819,  height: 1024, alt: "Social Media 9"  },
       { src: "/designs/others-03.webp", width: 1024, height: 521,  alt: "Social Media 10" },
@@ -187,35 +187,35 @@ export interface CaseStudy {
 export const caseStudies: CaseStudy[] = [
   {
     id: "learno",
-    title: "Learno — AI Educational App",
+    title: "Learno - AI Educational App",
     description:
-      "Full UI/UX prototype for Learno, an AI-powered voice-based learning app for children (K–Grade 4). Covers onboarding, subject selection, and interactive fox tutor screens.",
+      "Full UI/UX prototype for Learno, an AI-powered voice-based learning app for children (K-Grade 4). Covers onboarding, subject selection, and interactive fox tutor screens.",
     src: "/casestudies/learno.pdf",
   },
   {
     id: "milk-jo-prototype",
-    title: "Milk Jo — Prototype",
+    title: "Milk Jo - Prototype",
     description:
       "Interactive prototype for Milk Jo, a food & beverage ordering app. Detailed user flows covering menu browsing, cart, and checkout.",
     src: "/casestudies/milk-jo-prototype.pdf",
   },
   {
     id: "milk-jo-wireframe",
-    title: "Milk Jo — Wireframes",
+    title: "Milk Jo - Wireframes",
     description:
       "Low-fidelity wireframe set for the Milk Jo app, mapping the full information architecture before visual design.",
     src: "/casestudies/milk-jo-wireframe.pdf",
   },
   {
     id: "smart-hospital",
-    title: "Smart Hospital System — Prototype",
+    title: "Smart Hospital System - Prototype",
     description:
       "UI prototype for a smart hospital management system, covering patient intake, appointment booking, and dashboard views.",
     src: "/casestudies/smart-hospital-prototype.pdf",
   },
   {
     id: "jordan-news",
-    title: "Ammon News — Prototype",
+    title: "Ammon News - Prototype",
     description:
       "Wireframe set for a Jordan-focused news aggregator app, mapping navigation, article feed, and bookmarking flows.",
     src: "/casestudies/jordan-news-wireframe.pdf",

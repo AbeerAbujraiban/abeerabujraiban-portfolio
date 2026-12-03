@@ -21,7 +21,7 @@ export const personalInfo = {
 // About
 export const about = {
   bio: [
-    "I'm a software engineering student at JUST, graduating June 2026, with a passion for crafting seamless digital experiences. I love working at the intersection of engineering and design — where elegant code meets thoughtful UI/UX.",
+    "I'm a software engineering student at JUST, graduating June 2026, with a passion for crafting seamless digital experiences. I love working at the intersection of engineering and design - where elegant code meets thoughtful UI/UX.",
     "Over the past 5+ years, I've led design teams and managed social media for student organizations, delivering visual identities, event graphics, and digital campaigns. On the engineering side, I've built mobile apps with Flutter, full-stack web systems, and AI-powered applications using modern LLMs.",
   ],
 };
@@ -41,7 +41,7 @@ export const projects = [
     id: "learno",
     title: "Learno",
     description:
-      "AI-powered voice-based educational mobile app for children (K–Grade 4), featuring an interactive AI fox tutor that makes learning engaging and personalized.",
+      "AI-powered voice-based educational mobile app for children (K-Grade 4), featuring an interactive AI fox tutor that makes learning engaging and personalized.",
     longDescription:
       "Learno is an AI-powered educational mobile app for children from kindergarten through Grade 4. An interactive AI fox tutor communicates through voice, adapting lessons to each child's learning pace using GPT-4o for natural language understanding.",
     tech: ["Flutter", "FastAPI", "GPT-4o"],
@@ -123,7 +123,7 @@ export const certifications = [
     id: "ccna",
     name: "CCNA Introduction to Networks",
     issuer: "Cisco",
-    description: "Cisco Certified Network Associate — networking fundamentals, routing, and switching.",
+    description: "Cisco Certified Network Associate - networking fundamentals, routing, and switching.",
     image: "/certificates/ccna-intro-networks.webp",
   },
   {
@@ -181,7 +181,7 @@ export const certifications = [
   },
   {
     id: "madinat-alamal",
-    name: "EXPO Business City — Achievement Certificate",
+    name: "EXPO Business City - Achievement Certificate",
     issuer: "Jordanian Volunteer Program",
     description: "Certificate of achievement from the EXPO Business City event.",
     image: "/certificates/madinat-alamal.webp",

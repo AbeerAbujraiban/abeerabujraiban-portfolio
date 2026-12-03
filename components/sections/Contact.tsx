@@ -26,7 +26,7 @@ export default function Contact() {
             </h2>
             <p className="text-base sm:text-lg text-zinc-500 dark:text-zinc-400 mb-10 leading-[1.8] max-w-lg">
               Whether you have a software engineering opportunity, a project,
-              or just want to say hi — my inbox is always open.
+              or just want to say hi - my inbox is always open.
             </p>
           </AnimatedSection>
 

@@ -73,7 +73,7 @@ export default function CaseStudies() {
                   </div>
                 </button>
 
-                {/* Accordion panel — embedded PDF */}
+                {/* Accordion panel - embedded PDF */}
                 <motion.div
                   id={`cs-panel-${study.id}`}
                   role="region"

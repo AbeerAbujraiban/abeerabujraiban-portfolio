@@ -33,14 +33,14 @@
 
 /* ─── Utilities ─────────────────────────────────────────────────────────────── */
 @layer utilities {
-  /* ── Gradient text — violet (main page) */
+  /* ── Gradient text - violet (main page) */
   .gradient-text {
     @apply bg-gradient-to-r from-violet-600 via-purple-500 to-indigo-600;
     @apply dark:from-violet-400 dark:via-fuchsia-400 dark:to-indigo-400;
     @apply bg-clip-text text-transparent;
   }
 
-  /* ── Gradient text — rose (design page) */
+  /* ── Gradient text - rose (design page) */
   .gradient-text-rose {
     @apply bg-gradient-to-r from-rose-400 via-pink-400 to-orange-400;
     @apply bg-clip-text text-transparent;

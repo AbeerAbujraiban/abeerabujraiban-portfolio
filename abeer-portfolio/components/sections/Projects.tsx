@@ -90,7 +90,7 @@ function LearnoCarousel({ images }: { images: string[] }) {
         </span>
       </div>
 
-      {/* Lightbox with its own independent index — navigating inside stays enlarged */}
+      {/* Lightbox with its own independent index - navigating inside stays enlarged */}
       <Lightbox
         images={lightboxImages}
         index={lbIdx}

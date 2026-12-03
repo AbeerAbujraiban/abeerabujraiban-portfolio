@@ -53,7 +53,7 @@ export default function DesignHero() {
       {/* Dot grid */}
       <div className="absolute inset-0 dot-grid" aria-hidden="true" />
 
-      {/* Animated orbs — violet/indigo palette */}
+      {/* Animated orbs - violet/indigo palette */}
       <motion.div
         aria-hidden="true"
         animate={reduced ? {} : { x: [0, 50, 0], y: [0, -30, 0] }}
@@ -78,7 +78,7 @@ export default function DesignHero() {
         </FadeUp>
 
         {/* Headline */}
-        <h1 className="sr-only">Abeer Abujraiban — Creative Design Portfolio</h1>
+        <h1 className="sr-only">Abeer Abujraiban - Creative Design Portfolio</h1>
         <div className="mb-8" aria-hidden="true">
           <MaskReveal delay={0.1}>
             <span className="block font-display font-bold tracking-tight text-5xl sm:text-7xl lg:text-[7.5rem] leading-[1.05] gradient-text italic">
@@ -95,7 +95,7 @@ export default function DesignHero() {
         {/* Descriptor */}
         <FadeUp delay={0.52}>
           <p className="text-zinc-500 dark:text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto mb-12 leading-[1.85]">
-            A collection of graphic design, branding, UI/UX, and illustration work —
+            A collection of graphic design, branding, UI/UX, and illustration work - 
             built for real teams, events, and products over 5+ years.
           </p>
         </FadeUp>

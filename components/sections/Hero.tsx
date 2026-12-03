@@ -15,7 +15,7 @@ function scrollToSection(href: string) {
   else document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
 }
 
-/* ── Mask reveal — clip-path curtain, no overflow-hidden so glyphs never clip ── */
+/* ── Mask reveal - clip-path curtain, no overflow-hidden so glyphs never clip ── */
 function MaskReveal({
   children,
   delay,
@@ -79,7 +79,7 @@ export default function Hero() {
       {/* Dot grid */}
       <div className="absolute inset-0 dot-grid" aria-hidden="true" />
 
-      {/* Ambient orbs — static when reduced motion is preferred */}
+      {/* Ambient orbs - static when reduced motion is preferred */}
       <div
         aria-hidden="true"
         className="absolute -top-40 -left-52 w-[700px] h-[700px] rounded-full bg-violet-500/8 dark:bg-violet-500/7 blur-3xl pointer-events-none"
@@ -91,10 +91,10 @@ export default function Hero() {
 
       <div className="relative z-10 max-w-4xl w-full mx-auto text-center" style={{ perspective: "800px" }}>
 
-        {/* Accessible heading — visually hidden, screen readers use this */}
+        {/* Accessible heading - visually hidden, screen readers use this */}
         <h1 className="sr-only">{personalInfo.name}</h1>
 
-        {/* Animated name display — aria-hidden, screen readers use h1 above */}
+        {/* Animated name display - aria-hidden, screen readers use h1 above */}
         <div className="mb-6" aria-hidden="true">
           {/* First name */}
           <MaskReveal delay={0.08}>
@@ -102,7 +102,7 @@ export default function Hero() {
               {personalInfo.firstName}
             </span>
           </MaskReveal>
-          {/* Last name — small top gap ensures the two lines never touch */}
+          {/* Last name - small top gap ensures the two lines never touch */}
           <MaskReveal delay={0.32}>
             <span className="block font-display font-bold tracking-tight leading-[1.1] text-5xl sm:text-7xl lg:text-[7rem] text-zinc-900 dark:text-zinc-50">
               {personalInfo.lastName}
@@ -223,7 +223,7 @@ export default function Hero() {
                 <Github size={20} aria-hidden="true" />
               </motion.a>
             ) : (
-              <span title="GitHub — coming soon" className="text-zinc-200 dark:text-zinc-800 cursor-default">
+              <span title="GitHub - coming soon" className="text-zinc-200 dark:text-zinc-800 cursor-default">
                 <Github size={20} aria-hidden="true" />
               </span>
             )}
@@ -240,7 +240,7 @@ export default function Hero() {
                 <Linkedin size={20} aria-hidden="true" />
               </motion.a>
             ) : (
-              <span title="LinkedIn — coming soon" className="text-zinc-200 dark:text-zinc-800 cursor-default">
+              <span title="LinkedIn - coming soon" className="text-zinc-200 dark:text-zinc-800 cursor-default">
                 <Linkedin size={20} aria-hidden="true" />
               </span>
             )}

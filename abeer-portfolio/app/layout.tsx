@@ -22,11 +22,11 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL("https://abeerabujraiban.netlify.app"),
   title: {
-    default: "Abeer Abujraiban — Software Engineer & UI/UX Designer",
+    default: "Abeer Abujraiban - Software Engineer & UI/UX Designer",
     template: "%s | Abeer Abujraiban",
   },
   description:
-    "Portfolio of Abeer Abujraiban — a Software Engineering student at JUST (graduating June 2026) specialising in web development, Flutter/mobile apps, and UI/UX design. Based in Amman, Jordan.",
+    "Portfolio of Abeer Abujraiban - a Software Engineering student at JUST (graduating June 2026) specialising in web development, Flutter/mobile apps, and UI/UX design. Based in Amman, Jordan.",
   keywords: [
     "Abeer Abujraiban",
     "Software Engineer",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://abeerabujraiban.netlify.app",
-    title: "Abeer Abujraiban — Software Engineer & UI/UX Designer",
+    title: "Abeer Abujraiban - Software Engineer & UI/UX Designer",
     description:
       "Building digital experiences at the intersection of code and design.",
     siteName: "Abeer Abujraiban",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abeer Abujraiban — Software Engineer & UI/UX Designer",
+    title: "Abeer Abujraiban - Software Engineer & UI/UX Designer",
     description: "Building digital experiences at the intersection of code and design.",
     images: ["/og.png"],
   },
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true },
   },
   icons: {
-    // TODO: replace with a real favicon — drop favicon.ico + apple-touch-icon.png in /public/
+    // TODO: replace with a real favicon - drop favicon.ico + apple-touch-icon.png in /public/
     icon: "/favicon.ico",
   },
 };

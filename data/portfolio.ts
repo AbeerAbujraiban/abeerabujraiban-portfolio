@@ -21,9 +21,9 @@ export const personalInfo = {
 // About
 export const about = {
   bio: [
-    "I'm a Software Engineering graduate from Jordan University of Science and Technology (JUST), passionate about developing user-friendly web and mobile applications. I enjoy working at the intersection of engineering and design—where elegant code meets thoughtful UI/UX—to create intuitive, engaging, and meaningful digital experiences.",
+    "I'm a Software Engineering graduate from Jordan University of Science and Technology (JUST), passionate about developing user-friendly web and mobile applications. I enjoy working at the intersection of engineering and design - where elegant code meets thoughtful UI/UX - to create intuitive, engaging, and meaningful digital experiences.",
     "Through academic and personal projects, I've developed mobile applications using Flutter and web applications using Java, HTML, CSS, and JavaScript. I contributed to the development of an AI-powered educational platform by designing and implementing the Flutter user interface while collaborating on backend integration. I'm eager to apply my skills, contribute to real-world projects, and continue growing as a software engineer.",
-    "Beyond software development, I have experience in graphic design and visual content creation. I've led design teams, managed social media for student organizations, and created visual identities, event branding, and digital campaigns—strengthening my ability to combine technical expertise with creative problem-solving."
+    "Beyond software development, I have experience in graphic design and visual content creation. I've led design teams, managed social media for student organizations, and created visual identities, event branding, and digital campaigns - strengthening my ability to combine technical expertise with creative problem-solving."
   ],
 };
 
@@ -42,7 +42,7 @@ export const projects = [
     id: "learno",
     title: "Learno",
     description:
-      "AI-powered voice-based educational mobile app for children (K–Grade 4), featuring an interactive AI fox tutor that makes learning engaging and personalized.",
+      "AI-powered voice-based educational mobile app for children (K-Grade 4), featuring an interactive AI fox tutor that makes learning engaging and personalized.",
     longDescription:
       "Learno is an AI-powered educational mobile app for children from kindergarten through Grade 4. An interactive AI fox tutor communicates through voice, adapting lessons to each child's learning pace using GPT-4o for natural language understanding.",
     tech: ["Flutter", "FastAPI", "GPT-4o"],
@@ -124,7 +124,7 @@ export const certifications = [
     id: "ccna",
     name: "CCNA Introduction to Networks",
     issuer: "Cisco",
-    description: "Cisco Certified Network Associate — networking fundamentals, routing, and switching.",
+    description: "Cisco Certified Network Associate - networking fundamentals, routing, and switching.",
     image: "/certificates/ccna-intro-networks.webp",
   },
   {
@@ -182,7 +182,7 @@ export const certifications = [
   },
   {
     id: "madinat-alamal",
-    name: "EXPO Business City — Achievement Certificate",
+    name: "EXPO Business City - Achievement Certificate",
     issuer: "Jordanian Volunteer Program",
     description: "Certificate of achievement from the EXPO Business City event.",
     image: "/certificates/madinat-alamal.webp",

@@ -65,7 +65,7 @@ export default function DesignWorld() {
         </motion.h2>
 
         <motion.p {...anim(0.22)} className="mt-6 text-zinc-400 text-base sm:text-lg leading-[1.8] max-w-lg mx-auto">
-          Beyond the code lives a design practice — 5+ years of branding,
+          Beyond the code lives a design practice - 5+ years of branding,
           social media, event graphics, app UI, and hand-drawn illustration
           for real organisations.
         </motion.p>

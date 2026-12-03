@@ -23,7 +23,7 @@ export default function DesignPage() {
               <div>
                 <p className="text-zinc-600 dark:text-zinc-400 text-sm">
                   <span className="gradient-text font-semibold">{personalInfo.name}</span>
-                  {" "}— Design Portfolio
+                  {" "} - Design Portfolio
                 </p>
                 <p className="text-zinc-400 dark:text-zinc-500 text-xs mt-1">{personalInfo.email}</p>
               </div>

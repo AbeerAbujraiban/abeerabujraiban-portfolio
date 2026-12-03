@@ -11,7 +11,7 @@ const ease = [0.22, 1, 0.36, 1] as const;
 const ROW_HEIGHT = 260;
 
 // ---------------------------------------------------------------------------
-// Single category card — title + horizontal scroll strip with 3-D arc effect
+// Single category card - title + horizontal scroll strip with 3-D arc effect
 // ---------------------------------------------------------------------------
 function CategoryCard({
   category,
@@ -41,7 +41,7 @@ function CategoryCard({
     setCanRight(el.scrollLeft < el.scrollWidth - el.clientWidth - 4);
   }, []);
 
-  // ── Curved arc — direct DOM writes per rAF ──────────────────────────────────
+  // ── Curved arc - direct DOM writes per rAF ──────────────────────────────────
   const applyCurve = useCallback(() => {
     const container = scrollRef.current;
     if (!container || reduced) return;
@@ -191,7 +191,7 @@ function CategoryCard({
 }
 
 // ---------------------------------------------------------------------------
-// Root — one global lightbox for the entire gallery
+// Root - one global lightbox for the entire gallery
 // ---------------------------------------------------------------------------
 export default function DesignGallery() {
   const [lightbox, setLightbox] = useState<{ catIdx: number; imgIdx: number } | null>(null);
@@ -232,7 +232,7 @@ export default function DesignGallery() {
         ))}
       </div>
 
-      {/* Single global lightbox — never more than one mounted at once */}
+      {/* Single global lightbox - never more than one mounted at once */}
       <Lightbox
         images={lbImages}
         index={lbIdx}
